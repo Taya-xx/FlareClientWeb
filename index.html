@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101211">
+  <meta name="description" content="버전별 프로필과 세이브, 스팀 연동, 인게임 플레어 모드를 한곳에서. Windows용 Mindustry 런처 Flare Client.">
+  <meta property="og:title" content="Flare Client · Mindustry 런처">
+  <meta property="og:description" content="버전별 프로필과 세이브, Steam 연동부터 플레어 모드까지.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://taya-xx.github.io/FlareClientWeb/">
+  <meta property="og:image" content="https://taya-xx.github.io/FlareClientWeb/assets/terrain.webp">
+  <link rel="canonical" href="https://taya-xx.github.io/FlareClientWeb/">
+  <link rel="icon" type="image/png" href="assets/flare-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700;800&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+  <title>Flare Client · Mindustry 런처 다운로드</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="홈페이지 메뉴">
+      <a class="brand" href="#top">
+        <img src="assets/flare-icon.png" width="34" height="34" alt="">
+        <span>Flare Client</span>
+      </a>
+      <div class="nav-links">
+        <a href="#profiles">기능</a>
+        <a href="#download">다운로드</a>
+        <a class="nav-source" href="https://github.com/Taya-xx/FlareClient">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="title">
+      <img class="hero-terrain" src="assets/terrain.webp" width="1920" height="960" alt="" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Mindustry 런처</p>
+          <h1 id="title">Flare <span>Client</span></h1>
+          <p class="hero-description">버전마다 따로 쓰는 세이브, Steam 연동과 플레어 모드까지. Mindustry를 한곳에서.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" data-windows-download href="https://github.com/Taya-xx/FlareClient/releases/download/v5/Mindustry-Launcher-v5-Windows-x64.zip">
+              <span class="download-icon" aria-hidden="true"></span>Windows용 다운로드
+            </a>
+            <a class="text-link" data-release-notes href="https://github.com/Taya-xx/FlareClient/releases/tag/v5">변경사항 <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="download-meta">Windows x64 <span aria-hidden="true">·</span> <span data-windows-version>v5</span></p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="assets/flare-art.webp" width="480" height="480" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap profiles" id="profiles" aria-labelledby="profiles-title">
+      <div class="profile-copy reveal">
+        <h2 id="profiles-title">버전은 골라서,<br>세이브는 따로</h2>
+        <p>친구와는 v7 멀티, 혼자서는 v8 캠페인. 플레이할 버전마다 프로필 하나씩.</p>
+        <div class="feature-line">
+          <strong>원하는 데이터만 공유</strong>
+          <p>같은 버전 계열이라면 설계도, 설정, 캠페인 중 필요한 것만 골라서 공유.</p>
+        </div>
+        <div class="feature-line">
+          <strong>GitHub 동기화</strong>
+          <p>내 비공개 저장소에 프로필과 게임 데이터를 동기화.</p>
+        </div>
+      </div>
+      <figure class="profile-shot reveal">
+        <img src="assets/profiles.webp" width="1110" height="740" loading="lazy" decoding="async" alt="세르플로 캠페인, 친구와 멀티, 클래식 프로필이 나란히 보이는 Flare Client 화면">
+      </figure>
+    </section>
+
+    <section class="section build-section" id="flare-build" aria-labelledby="build-title">
+      <div class="wrap">
+        <div class="section-top reveal">
+          <div>
+            <h2 id="build-title">플레어 빌드</h2>
+            <p>Mindustry v160.8 프로필에서 선택.</p>
+          </div>
+        </div>
+        <div class="build-grid">
+          <article class="build-card reveal">
+            <h3>개선된 캠페인</h3>
+            <p>자리를 비운 지역의 전투와 유닛 채굴도 계속. 싱글플레이에서 플레어 모드로 켜고 끄기.</p>
+          </article>
+          <article class="build-card reveal">
+            <h3>부대 관리</h3>
+            <p>선택한 유닛을 부대로 묶고 필요할 때 한 번에 다시 선택. 유닛 종류와 수량도 바로 확인.</p>
+          </article>
+          <article class="build-card reveal">
+            <h3>Steam 연동</h3>
+            <p>Steam에서 Mindustry를 보유했다면 계정을 연결해 Steam 지원 빌드로 실행.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap downloads" id="download" aria-labelledby="download-title">
+      <div class="download-panel reveal">
+        <div class="download-copy">
+          <h2 id="download-title">Flare Client 다운로드</h2>
+          <p>ZIP을 풀고 <code>Mindustry Launcher.exe</code> 실행.<br>게임은 프로필에서 처음 실행할 때 소스부터 빌드.</p>
+        </div>
+        <div class="download-side">
+          <a class="button button-primary" data-windows-download href="https://github.com/Taya-xx/FlareClient/releases/download/v5/Mindustry-Launcher-v5-Windows-x64.zip">
+            <span class="download-icon" aria-hidden="true"></span>Windows용 ZIP
+          </a>
+          <p class="download-meta">Windows x64 <span aria-hidden="true">·</span> <span data-windows-version>v5</span></p>
+        </div>
+      </div>
+      <div class="download-links reveal">
+        <a class="text-link" href="https://github.com/Taya-xx/FlareClient/releases">모든 버전 <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="https://github.com/Taya-xx/FlareClient/releases/tag/v4">Android 마지막 배포판 v4 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Flare Client · Taya-xx</span>
+      <div class="footer-links">
+        <a href="https://github.com/Taya-xx/FlareClient/blob/main/LICENSE">GPL-3.0</a>
+        <a href="https://github.com/Anuken/Mindustry">게임 원본 · Mindustry</a>
+        <a href="https://github.com/Taya-xx/FlareClientWeb">웹 소스</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
