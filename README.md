@@ -6,6 +6,6 @@ GitHub Pages에서 제공하는 다운로드 페이지. 최신 Windows ZIP과 �
 
 ## 이미지 출처
 
-- `terrain.webp`와 `profiles.webp`는 [Flare Client v5](https://github.com/Taya-xx/FlareClient/tree/v5)의 지형과 예시 프로필 화면.
+- `terrain.webp`와 `profiles*.webp`는 [Flare Client v5](https://github.com/Taya-xx/FlareClient/tree/v5)의 지형과 예시 프로필 화면
 - `flare-art.webp`와 `flare-icon.png`는 [Flare Client 아이콘](https://github.com/Taya-xx/FlareClient/blob/v5/windows/Assets/launcher-icon.png)의 크기와 파일 형식을 바꾼 이미지.
 - 지형과 아이콘의 스프라이트 원본은 Anuken과 기여자의 [Mindustry](https://github.com/Anuken/Mindustry/tree/v160.8). [GPL-3.0 라이선스](assets/MINDUSTRY-LICENSE.txt).
