@@ -147,8 +147,12 @@ function showLanguage(language) {
   }
 
   for (const image of screenshots) {
-    const source = "assets/" + image.dataset.preview + screenshotSuffix[language] + ".webp";
-    if (image.getAttribute("src") !== source) image.src = source;
+    const base = "assets/" + image.dataset.preview + screenshotSuffix[language];
+    const source = base + ".webp";
+    if (image.getAttribute("src") === source) continue;
+
+    image.srcset = base + "-720.webp 720w, " + source + " " + image.getAttribute("width") + "w";
+    image.src = source;
   }
 }
 

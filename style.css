@@ -354,7 +354,7 @@ main > .section > .wrap { align-self: start; }
 }
 
 @media (max-width: 900px) {
-  .hero-preview { --hero-terrain: url("assets/terrain-800.webp"); }
+  .hero-preview { --hero-terrain: url("assets/terrain-640.webp"); }
 }
 
 @media (max-width: 767px) {
