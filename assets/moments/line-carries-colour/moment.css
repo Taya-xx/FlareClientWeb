@@ -12,5 +12,6 @@
 .mo-lc__stage > .mo-lc__line { position: absolute; left: 0; right: 0; top: var(--mo-cut); height: 1px; background: var(--accent); will-change: top; }
 .mo-lc--surface { --mo-from: var(--p-surface, var(--surface)); }
 .mo-lc--inverse { --mo-from: var(--p-inv-bg, var(--bg)); }
-.mo-lc.is-open > .mo-lc__stage { display: none; }
+/* Reverse scrolling still needs the stage's dimensions while the cover is hidden. */
+.mo-lc.is-open > .mo-lc__stage { visibility: hidden; }
 @media (prefers-reduced-motion: reduce) { .mo-lc > .mo-lc__stage { display: none; } }
